@@ -1,0 +1,182 @@
+Running: D:\Misc\MyProgs\Magellan\ThirdSoft\osmconvert64-0.8.8p.exe D:\Misc\MyProgs\Magellan\Maps\andorra-260529.osm.pbf --out-statistics
+timestamp min: 2006-03-14T13:46:57Z
+timestamp max: 2026-05-29T18:36:58Z
+lon min: 1.2912192
+lon max: 1.8246545
+lat min: 42.3238052
+lat max: 42.7821915
+nodes: 491887
+ways: 26125
+relations: 768
+node id min: 625025
+node id max: 13894136702
+way id min: 5203906
+way id max: 1521957145
+relation id min: 18
+relation id max: 20735858
+keyval pairs max: 505
+keyval pairs max object: relation 9407
+noderefs max: 1515
+noderefs max object: way 994931788
+relrefs max: 7360
+relrefs max object: relation 19463616
+Bounding box: minLat=42.3238052, minLon=1.2912192, maxLat=42.7821915, maxLon=1.8246545
+Running: D:\Misc\MyProgs\Magellan\ThirdSoft\osmconvert64-0.8.8p.exe D:\Misc\MyProgs\Magellan\Maps\andorra-260529.osm.pbf -o=D:\Misc\MyProgs\Magellan\work\andorra-260529.osm.o5m
+Running: C:\Program Files\Java\jre1.8.0_491\bin\java.exe -jar D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen.jar -i D:\Misc\MyProgs\Magellan\work\andorra-260529.osm.o5m -o andorra-260529.imi -t D:\Misc\MyProgs\Magellan\output -b 42.3238052,1.2912192,42.7821915,1.8246545
+layer 0, width 29632, height 25472
+layer 1, width 14816, height 12736
+layer 2, width 7408, height 6368
+layer 3, width 3704, height 3184
+Sat May 30 18:25:03 EEST 2026
+
+
+--------------   WAYS   -------------------
+
+--------------   RELATIONS   -------------------
+
+There are so many Nodes :491887
+There are so many Ways :26125
+Sat May 30 18:25:04 EEST 2026
+Way not resolved : 347897680
+Way not resolved : 397093304
+Way not resolved : 397093303
+Way not resolved : 397093312
+Way not resolved : 397093306
+Way not resolved : 397093301
+Way not resolved : 397093311
+Way not resolved : 397091543
+Way not resolved : 397091548
+Way not resolved : 1258435843
+Way not resolved : 45375696
+Way not resolved : 397090980
+Way not resolved : 347897656
+Way not resolved : 1258435860
+Way not resolved : 45361256
+Way not resolved : 45361257
+Way not resolved : 397090679
+Way not resolved : 397090680
+Way not resolved : 397090675
+Way not resolved : 397090681
+Way not resolved : 397089886
+Way not resolved : 397089891
+Way not resolved : 1258435848
+Way not resolved : 397089893
+Way not resolved : 397089895
+Way not resolved : 397089888
+Way not resolved : 45331716
+Way not resolved : 347897654
+Way not resolved : 397089890
+Way not resolved : 397089894
+Way not resolved : 397089884
+Way not resolved : 397089899
+Way not resolved : 347897660
+Way not resolved : 45369263
+Way not resolved : 45331724
+Way not resolved : 397089902
+Way not resolved : 397086794
+Way not resolved : 347897689
+Way not resolved : 397086795
+Way not resolved : 397086797
+Way not resolved : 397086796
+Way not resolved : 397086792
+Way not resolved : 397086798
+Way not resolved : 83094819
+Way not resolved : 397085634
+Way not resolved : 156953576
+Way not resolved : 158347077
+Way not resolved : 83094910
+Way not resolved : 159575935
+Way not resolved : 157743440
+Way not resolved : 136980457
+Way not resolved : 1258435846
+Way not resolved : 1258435857
+Way not resolved : 1415938360
+Way not resolved : 397093310
+Way not resolved : 397093300
+Way not resolved : 397093302
+Way not resolved : 397093309
+Way not resolved : 1258046206
+Way not resolved : 397093307
+Way not resolved : 1258046207
+Way not resolved : 208225184
+Way not resolved : 208225175
+Way not resolved : 208225186
+Sat May 30 18:25:07 EEST 2026
+Bottomleft 42.323742, 1.291248
+TopRight42.782238, 1.824624
+Download Map
+MaxX extend 29631
+MaxY extend 25471
+Generate Way File: 0 sec
+Drop empty Way :347897680
+Drop empty Way :397093304
+Drop empty Way :397093303
+Drop empty Way :397093312
+Drop empty Way :397093306
+Drop empty Way :397093301
+Drop empty Way :397093311
+Drop empty Way :397091543
+Drop empty Way :397091548
+Drop empty Way :1258435843
+Drop empty Way :45375696
+Drop empty Way :397090980
+Drop empty Way :347897656
+Drop empty Way :1258435860
+Drop empty Way :45361256
+Drop empty Way :45361257
+Drop empty Way :397090679
+Drop empty Way :397090680
+Drop empty Way :397090675
+Drop empty Way :397090681
+Drop empty Way :397089886
+Drop empty Way :397089891
+Drop empty Way :1258435848
+Drop empty Way :397089893
+Drop empty Way :397089895
+Drop empty Way :397089888
+Drop empty Way :45331716
+Drop empty Way :347897654
+Drop empty Way :397089890
+Drop empty Way :397089894
+Drop empty Way :397089884
+Drop empty Way :397089899
+Drop empty Way :347897660
+Drop empty Way :45369263
+Drop empty Way :45331724
+Drop empty Way :397089902
+Drop empty Way :397086794
+Drop empty Way :347897689
+Drop empty Way :397086795
+Drop empty Way :397086797
+Drop empty Way :397086796
+Drop empty Way :397086792
+Drop empty Way :397086798
+Drop empty Way :83094819
+Drop empty Way :397085634
+Drop empty Way :156953576
+Drop empty Way :158347077
+Drop empty Way :83094910
+Drop empty Way :159575935
+Drop empty Way :157743440
+Drop empty Way :136980457
+Drop empty Way :1258435846
+Drop empty Way :1258435857
+Drop empty Way :1415938360
+Drop empty Way :397093310
+Drop empty Way :397093300
+Drop empty Way :397093302
+Drop empty Way :397093309
+Drop empty Way :1258046206
+Drop empty Way :397093307
+Drop empty Way :1258046207
+Drop empty Way :208225184
+Drop empty Way :208225175
+Drop empty Way :208225186
+Generate Groups: 0 sec
+Sort for Cells: 1 sec
+Set Number in Cell: 2 sec
+Sort for Text: 2 sec
+Gen Text DB: 2 sec
+Sort for Cells: 3 sec
+Generate Layers: 3 sec
+Duration : 4 sec

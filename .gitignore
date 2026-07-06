@@ -1,0 +1,30 @@
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+# Editor directories
+.idea/
+
+# OS files
+ehthumbs.db
+Icon?
+
+# Ignore build artifacts created by tooling (keep `dist/` if you want to ship portable bundle)
+build/
+*.egg-info/
+
+# Python virtual envs
+env/
+venv/
+
+# PyInstaller
+build/
+dist/
+
+# Keep tools and dist as per user preference; do not ignore `tools/` or `dist/`

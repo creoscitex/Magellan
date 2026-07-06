@@ -1,0 +1,27 @@
+{
+  "input_path": "D:/Misc/MagellanBuilder/work/Odessa_custom.clean_labels_translit.o5m",
+  "preset_scope": "odessa-custom-clean-labels-translit",
+  "selected_region": "",
+  "clip_bbox": "",
+  "cleanup_profile": "none",
+  "cleanup_groups": [
+    "roads",
+    "railways",
+    "water",
+    "places",
+    "green",
+    "surfaces",
+    "farmland",
+    "poi"
+  ],
+  "transliterate_labels": false,
+  "output_name": "Ode5",
+  "output_dir": "D:\\Misc\\MyProgs\\Magellan\\output",
+  "work_dir": "D:\\Misc\\MyProgs\\Magellan\\work",
+  "tools_dir": "D:\\Misc\\MyProgs\\Magellan\\tools",
+  "java": "C:/Program Files/Java/jre1.8.0_491/bin/java.exe",
+  "osmconvert": "D:/Misc/MyProgs/Magellan/tools/osmconvert64-0.8.8p.exe",
+  "mm_gen_jar": "D:/Misc/MyProgs/Magellan/tools/mm.gen.jar",
+  "osmfilter": "D:/Misc/MyProgs/Magellan/tools/osmfilter.exe",
+  "remove_empty_tags": false
+}

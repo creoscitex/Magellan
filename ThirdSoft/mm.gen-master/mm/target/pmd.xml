@@ -1,0 +1,1072 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pmd version="4.3" timestamp="2026-06-05T14:47:28.820">
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\db\CompressTable.java">
+<violation beginline="59" endline="59" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.db" class="CompressTable" method="getCompressionFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="88" endline="88" begincolumn="61" endcolumn="75" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.db" class="CompressTable" method="compressTable" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="105" endline="105" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.db" class="CompressTable" method="compressTable" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\db\DataBase.java">
+<violation beginline="37" endline="37" begincolumn="40" endcolumn="42" rule="FinalFieldCouldBeStatic" ruleset="Design Rules" package="mm.db" class="DataBase" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#FinalFieldCouldBeStatic" priority="3">
+This final field could be made static
+</violation>
+<violation beginline="50" endline="50" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.db" class="DataBase" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="83" endline="83" begincolumn="69" endcolumn="107" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.db" class="DataBase" method="close" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="114" endline="114" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.db" class="DataBase" method="close" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\db\Table.java">
+<violation beginline="74" endline="74" begincolumn="51" endcolumn="64" rule="ArrayIsStoredDirectly" ruleset="Security Code Guidelines" package="mm.db" class="Table$Page" externalInfoUrl="http://pmd.sourceforge.net/rules/sunsecure.html#ArrayIsStoredDirectly" priority="3">
+The user-supplied array 'b' is stored directly.
+</violation>
+<violation beginline="93" endline="93" begincolumn="25" endcolumn="33" rule="MethodReturnsInternalArray" ruleset="Security Code Guidelines" package="mm.db" class="Table$Page" method="getB" externalInfoUrl="http://pmd.sourceforge.net/rules/sunsecure.html#MethodReturnsInternalArray" priority="3">
+Returning 'b' may expose an internal array.
+</violation>
+<violation beginline="171" endline="171" begincolumn="33" endcolumn="51" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.db" class="Table$Page" method="flush" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="176" endline="176" begincolumn="55" endcolumn="78" rule="ArrayIsStoredDirectly" ruleset="Security Code Guidelines" package="mm.db" class="Table" externalInfoUrl="http://pmd.sourceforge.net/rules/sunsecure.html#ArrayIsStoredDirectly" priority="3">
+The user-supplied array 'fields' is stored directly.
+</violation>
+<violation beginline="176" endline="176" begincolumn="81" endcolumn="100" rule="ArrayIsStoredDirectly" ruleset="Security Code Guidelines" package="mm.db" class="Table" externalInfoUrl="http://pmd.sourceforge.net/rules/sunsecure.html#ArrayIsStoredDirectly" priority="3">
+The user-supplied array 'names' is stored directly.
+</violation>
+<violation beginline="208" endline="208" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.db" class="Table" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="229" endline="229" begincolumn="25" endcolumn="45" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.db" class="Table" method="close" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="245" endline="245" begincolumn="33" endcolumn="51" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.db" class="Table" method="getPage" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="271" endline="271" begincolumn="33" endcolumn="51" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.db" class="Table" method="addRow" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="290" endline="297" begincolumn="24" endcolumn="17" rule="ConfusingTernary" ruleset="Design Rules" package="mm.db" class="Table" method="writeByte" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConfusingTernary" priority="3">
+Avoid if (x != y) ..; else ..;
+</violation>
+<violation beginline="303" endline="310" begincolumn="24" endcolumn="17" rule="ConfusingTernary" ruleset="Design Rules" package="mm.db" class="Table" method="readByte" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConfusingTernary" priority="3">
+Avoid if (x != y) ..; else ..;
+</violation>
+<violation beginline="316" endline="323" begincolumn="24" endcolumn="17" rule="ConfusingTernary" ruleset="Design Rules" package="mm.db" class="Table" method="writeShort" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConfusingTernary" priority="3">
+Avoid if (x != y) ..; else ..;
+</violation>
+<violation beginline="329" endline="336" begincolumn="24" endcolumn="17" rule="ConfusingTernary" ruleset="Design Rules" package="mm.db" class="Table" method="readShort" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConfusingTernary" priority="3">
+Avoid if (x != y) ..; else ..;
+</violation>
+<violation beginline="342" endline="349" begincolumn="24" endcolumn="17" rule="ConfusingTernary" ruleset="Design Rules" package="mm.db" class="Table" method="writeInt" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConfusingTernary" priority="3">
+Avoid if (x != y) ..; else ..;
+</violation>
+<violation beginline="355" endline="362" begincolumn="24" endcolumn="17" rule="ConfusingTernary" ruleset="Design Rules" package="mm.db" class="Table" method="readInt" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConfusingTernary" priority="3">
+Avoid if (x != y) ..; else ..;
+</violation>
+<violation beginline="368" endline="375" begincolumn="24" endcolumn="17" rule="ConfusingTernary" ruleset="Design Rules" package="mm.db" class="Table" method="writeString" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConfusingTernary" priority="3">
+Avoid if (x != y) ..; else ..;
+</violation>
+<violation beginline="381" endline="388" begincolumn="24" endcolumn="17" rule="ConfusingTernary" ruleset="Design Rules" package="mm.db" class="Table" method="readString" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConfusingTernary" priority="3">
+Avoid if (x != y) ..; else ..;
+</violation>
+<violation beginline="432" endline="432" begincolumn="17" endcolumn="30" rule="MethodReturnsInternalArray" ruleset="Security Code Guidelines" package="mm.db" class="Table" method="getFields" externalInfoUrl="http://pmd.sourceforge.net/rules/sunsecure.html#MethodReturnsInternalArray" priority="3">
+Returning 'fields' may expose an internal array.
+</violation>
+<violation beginline="473" endline="554" begincolumn="25" endcolumn="25" rule="SwitchDensity" ruleset="Design Rules" package="mm.db" class="Table" method="getFieldDescriptor" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#SwitchDensity" priority="3">
+A high ratio of statements to labels in a switch statement.  Consider refactoring.
+</violation>
+<violation beginline="563" endline="563" begincolumn="17" endcolumn="29" rule="MethodReturnsInternalArray" ruleset="Security Code Guidelines" package="mm.db" class="Table" method="getNames" externalInfoUrl="http://pmd.sourceforge.net/rules/sunsecure.html#MethodReturnsInternalArray" priority="3">
+Returning 'names' may expose an internal array.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\config\Group.java">
+<violation beginline="31" endline="31" begincolumn="41" endcolumn="64" rule="ArrayIsStoredDirectly" ruleset="Security Code Guidelines" package="mm.gen.config" class="Group" externalInfoUrl="http://pmd.sourceforge.net/rules/sunsecure.html#ArrayIsStoredDirectly" priority="3">
+The user-supplied array 'layers' is stored directly.
+</violation>
+<violation beginline="51" endline="51" begincolumn="17" endcolumn="30" rule="MethodReturnsInternalArray" ruleset="Security Code Guidelines" package="mm.gen.config" class="Group" method="getLayers" externalInfoUrl="http://pmd.sourceforge.net/rules/sunsecure.html#MethodReturnsInternalArray" priority="3">
+Returning 'layers' may expose an internal array.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\config\MapConfig.java">
+<violation beginline="33" endline="33" begincolumn="19" endcolumn="47" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.gen.config" class="MapConfig" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="35" endline="35" begincolumn="45" endcolumn="64" rule="ArrayIsStoredDirectly" ruleset="Security Code Guidelines" package="mm.gen.config" class="MapConfig" externalInfoUrl="http://pmd.sourceforge.net/rules/sunsecure.html#ArrayIsStoredDirectly" priority="3">
+The user-supplied array 'groups' is stored directly.
+</violation>
+<violation beginline="58" endline="58" begincolumn="17" endcolumn="30" rule="MethodReturnsInternalArray" ruleset="Security Code Guidelines" package="mm.gen.config" class="MapConfig" method="getGroups" externalInfoUrl="http://pmd.sourceforge.net/rules/sunsecure.html#MethodReturnsInternalArray" priority="3">
+Returning 'groups' may expose an internal array.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\config\inst\CopyStaticFiles.java">
+<violation beginline="82" endline="82" begincolumn="53" endcolumn="86" rule="SimpleDateFormatNeedsLocale" ruleset="Design Rules" package="mm.gen.config.inst" class="CopyStaticFiles" method="genCVG_MAP_MSF" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#SimpleDateFormatNeedsLocale" priority="3">
+When instantiating a SimpleDateFormat object, specify a Locale
+</violation>
+<violation beginline="83" endline="83" begincolumn="56" endcolumn="87" rule="SimpleDateFormatNeedsLocale" ruleset="Design Rules" package="mm.gen.config.inst" class="CopyStaticFiles" method="genCVG_MAP_MSF" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#SimpleDateFormatNeedsLocale" priority="3">
+When instantiating a SimpleDateFormat object, specify a Locale
+</violation>
+<violation beginline="119" endline="119" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.config.inst" class="CopyStaticFiles" method="copyStaticFiles" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\db\AreaClipper.java">
+<violation beginline="131" endline="131" begincolumn="75" endcolumn="84" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="AreaClipper$AreaNodesList" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="135" endline="135" begincolumn="59" endcolumn="104" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="AreaClipper$AreaNodesList" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="139" endline="139" begincolumn="74" endcolumn="83" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="AreaClipper$AreaNodesList" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="143" endline="143" begincolumn="59" endcolumn="102" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="AreaClipper$AreaNodesList" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="147" endline="147" begincolumn="51" endcolumn="75" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="AreaClipper$AreaNodesList" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="296" endline="296" begincolumn="24" endcolumn="36" rule="UseCollectionIsEmpty" ruleset="Design Rules" package="mm.gen.db" class="AreaClipper" method="clipArea" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UseCollectionIsEmpty" priority="3">
+Substitute calls to size() == 0 (or size() != 0) with calls to isEmpty()
+</violation>
+<violation beginline="297" endline="297" begincolumn="41" endcolumn="49" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="AreaClipper" method="clipArea" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\db\BoundingBox.java">
+<violation beginline="191" endline="191" begincolumn="46" endcolumn="54" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="BoundingBox" method="cutWay" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="201" endline="201" begincolumn="62" endcolumn="70" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="BoundingBox" method="cutWay" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="204" endline="204" begincolumn="70" endcolumn="79" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="BoundingBox" method="cutWay" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="217" endline="217" begincolumn="70" endcolumn="79" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="BoundingBox" method="cutWay" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="248" endline="248" begincolumn="33" endcolumn="42" rule="UseCollectionIsEmpty" ruleset="Design Rules" package="mm.gen.db" class="BoundingBox" method="rightRound" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UseCollectionIsEmpty" priority="3">
+Substitute calls to size() == 0 (or size() != 0) with calls to isEmpty()
+</violation>
+<violation beginline="266" endline="266" begincolumn="46" endcolumn="55" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="BoundingBox" method="turnWayArround" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\db\GenGroupFile.java">
+<violation beginline="72" endline="73" begincolumn="41" endcolumn="60" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.gen.db" class="GenGroupFile" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'getMaxAllowedExtend' called during object construction
+</violation>
+<violation beginline="75" endline="76" begincolumn="42" endcolumn="60" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.gen.db" class="GenGroupFile" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'getMaxAllowedExtend' called during object construction
+</violation>
+<violation beginline="78" endline="79" begincolumn="17" endcolumn="40" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="GenGroupFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="80" endline="81" begincolumn="51" endcolumn="92" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.gen.db" class="GenGroupFile" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'getMaxAllowedExtend' called during object construction
+</violation>
+<violation beginline="82" endline="83" begincolumn="17" endcolumn="40" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="GenGroupFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="84" endline="85" begincolumn="51" endcolumn="92" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.gen.db" class="GenGroupFile" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'getMaxAllowedExtend' called during object construction
+</violation>
+<violation beginline="98" endline="98" begincolumn="41" endcolumn="91" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="118" endline="118" begincolumn="49" endcolumn="75" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="getPoints" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="138" endline="138" begincolumn="55" endcolumn="80" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="writePolyLine" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="148" endline="148" begincolumn="65" endcolumn="81" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="writePolyLine" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="162" endline="162" begincolumn="61" endcolumn="89" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="createPolyArea" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="169" endline="169" begincolumn="61" endcolumn="89" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="createPolyArea" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="189" endline="189" begincolumn="24" endcolumn="32" rule="UseCollectionIsEmpty" ruleset="Design Rules" package="mm.gen.db" class="GenGroupFile" method="writePolyArea" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UseCollectionIsEmpty" priority="3">
+Substitute calls to size() == 0 (or size() != 0) with calls to isEmpty()
+</violation>
+<violation beginline="194" endline="194" begincolumn="65" endcolumn="85" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="writePolyArea" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="266" endline="266" begincolumn="45" endcolumn="88" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="genGroup" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="298" endline="298" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.db" class="GenGroupFile" method="genGroup" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="306" endline="344" begincolumn="74" endcolumn="50" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="sortCells" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="347" endline="347" begincolumn="33" endcolumn="51" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.db" class="GenGroupFile" method="sortCells" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="355" endline="355" begincolumn="51" endcolumn="93" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="setNumberInCell" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="357" endline="357" begincolumn="74" endcolumn="101" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="setNumberInCell" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="358" endline="364" begincolumn="74" endcolumn="50" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="setNumberInCell" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="380" endline="380" begincolumn="49" endcolumn="66" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="GenGroupFile" method="setNumberInCell" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="386" endline="386" begincolumn="33" endcolumn="51" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.db" class="GenGroupFile" method="setNumberInCell" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="395" endline="434" begincolumn="74" endcolumn="50" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="sort" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="437" endline="437" begincolumn="33" endcolumn="51" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.db" class="GenGroupFile" method="sort" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="458" endline="458" begincolumn="38" endcolumn="77" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="genTextDb" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="461" endline="461" begincolumn="63" endcolumn="107" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="genTextDb" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="476" endline="476" begincolumn="56" endcolumn="83" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="genLayers" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="479" endline="480" begincolumn="64" endcolumn="65" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="genLayers" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="481" endline="482" begincolumn="53" endcolumn="102" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="genLayers" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="484" endline="491" begincolumn="74" endcolumn="50" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenGroupFile" method="genLayers" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="504" endline="504" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.db" class="GenGroupFile" method="genLayers" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\db\GenGroupTextDB.java">
+<violation beginline="73" endline="73" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.db" class="GenGroupTextDB" method="genTextDb" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\db\GenMultiWayFile.java">
+<violation beginline="38" endline="126" begincolumn="8" endcolumn="1" rule="ClassWithOnlyPrivateConstructorsShouldBeFinal" ruleset="Design Rules" package="mm.gen.db" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ClassWithOnlyPrivateConstructorsShouldBeFinal" priority="1">
+A class which only has private constructors should be final
+</violation>
+<violation beginline="50" endline="50" begincolumn="43" endcolumn="52" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenMultiWayFile" method="getWay" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="76" endline="76" begincolumn="67" endcolumn="80" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenMultiWayFile" method="genWayFile" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="83" endline="83" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.db" class="GenMultiWayFile" method="genWayFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="96" endline="119" begincolumn="33" endcolumn="33" rule="ConfusingTernary" ruleset="Design Rules" package="mm.gen.db" class="GenMultiWayFile" method="genRelationFile" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConfusingTernary" priority="3">
+Avoid if (x != y) ..; else ..;
+</violation>
+<violation beginline="97" endline="97" begincolumn="41" endcolumn="58" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="GenMultiWayFile" method="genRelationFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="100" endline="100" begincolumn="76" endcolumn="102" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenMultiWayFile" method="genRelationFile" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="103" endline="103" begincolumn="79" endcolumn="108" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="GenMultiWayFile" method="genRelationFile" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="105" endline="105" begincolumn="57" endcolumn="74" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="GenMultiWayFile" method="genRelationFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="122" endline="122" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.db" class="GenMultiWayFile" method="genRelationFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\db\Main.java">
+<violation beginline="36" endline="208" begincolumn="19" endcolumn="1" rule="UseSingleton" ruleset="Design Rules" package="mm.gen.db" class="Main" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UseSingleton" priority="3">
+All methods are static.  Consider using Singleton instead.  Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+</violation>
+<violation beginline="71" endline="71" begincolumn="17" endcolumn="61" rule="LocalVariableCouldBeFinal" ruleset="Optimization Rules" package="mm.gen.db" class="Main" method="generateRawFiles" variable="generator" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#LocalVariableCouldBeFinal" priority="3">
+Local variable 'generator' could be declared final
+</violation>
+<violation beginline="87" endline="87" begincolumn="25" endcolumn="61" rule="LocalVariableCouldBeFinal" ruleset="Optimization Rules" package="mm.gen.db" class="Main" method="genMap" variable="minLat" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#LocalVariableCouldBeFinal" priority="3">
+Local variable 'minLat' could be declared final
+</violation>
+<violation beginline="88" endline="88" begincolumn="25" endcolumn="61" rule="LocalVariableCouldBeFinal" ruleset="Optimization Rules" package="mm.gen.db" class="Main" method="genMap" variable="minLon" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#LocalVariableCouldBeFinal" priority="3">
+Local variable 'minLon' could be declared final
+</violation>
+<violation beginline="89" endline="89" begincolumn="25" endcolumn="61" rule="LocalVariableCouldBeFinal" ruleset="Optimization Rules" package="mm.gen.db" class="Main" method="genMap" variable="maxLat" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#LocalVariableCouldBeFinal" priority="3">
+Local variable 'maxLat' could be declared final
+</violation>
+<violation beginline="90" endline="90" begincolumn="25" endcolumn="61" rule="LocalVariableCouldBeFinal" ruleset="Optimization Rules" package="mm.gen.db" class="Main" method="genMap" variable="maxLon" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#LocalVariableCouldBeFinal" priority="3">
+Local variable 'maxLon' could be declared final
+</violation>
+<violation beginline="91" endline="91" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="genMap" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="92" endline="92" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="genMap" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="93" endline="93" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="genMap" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="99" endline="99" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="genMap" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="103" endline="103" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="genMap" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="106" endline="106" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="genMap" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="109" endline="109" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="genMap" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="112" endline="112" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="genMap" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="115" endline="115" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="genMap" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="118" endline="118" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="genMap" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="121" endline="121" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="genMap" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="127" endline="127" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="genMap" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="130" endline="130" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="genMap" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="153" endline="153" begincolumn="45" endcolumn="57" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="Main" method="main" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="156" endline="156" begincolumn="46" endcolumn="58" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="Main" method="main" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="159" endline="159" begincolumn="44" endcolumn="56" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="Main" method="main" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="162" endline="162" begincolumn="33" endcolumn="63" rule="LocalVariableCouldBeFinal" ruleset="Optimization Rules" package="mm.gen.db" class="Main" method="main" variable="coord" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#LocalVariableCouldBeFinal" priority="3">
+Local variable 'coord' could be declared final
+</violation>
+<violation beginline="163" endline="163" begincolumn="51" endcolumn="63" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="Main" method="main" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="164" endline="175" begincolumn="33" endcolumn="33" rule="ConfusingTernary" ruleset="Design Rules" package="mm.gen.db" class="Main" method="main" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConfusingTernary" priority="3">
+Avoid if (x != y) ..; else ..;
+</violation>
+<violation beginline="178" endline="180" begincolumn="17" endcolumn="17" rule="NonThreadSafeSingleton" ruleset="Design Rules" package="mm.gen.db" class="Main" method="main" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#NonThreadSafeSingleton" priority="3">
+Singleton is not thread safe
+</violation>
+<violation beginline="183" endline="183" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="main" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="186" endline="186" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="main" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="189" endline="189" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="main" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="192" endline="192" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="main" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="196" endline="196" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="main" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="201" endline="201" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="Main" method="main" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="203" endline="203" begincolumn="25" endcolumn="68" rule="LocalVariableCouldBeFinal" ruleset="Optimization Rules" package="mm.gen.db" class="Main" method="main" variable="converter" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#LocalVariableCouldBeFinal" priority="3">
+Local variable 'converter' could be declared final
+</violation>
+<violation beginline="204" endline="204" begincolumn="25" endcolumn="64" rule="LocalVariableCouldBeFinal" ruleset="Optimization Rules" package="mm.gen.db" class="Main" method="main" variable="generator" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#LocalVariableCouldBeFinal" priority="3">
+Local variable 'generator' could be declared final
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\db\MultiWayShredder.java">
+<violation beginline="124" endline="124" begincolumn="61" endcolumn="77" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="MultiWayShredder" method="shredderWay" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="140" endline="140" begincolumn="61" endcolumn="77" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="MultiWayShredder" method="shredderWay" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="154" endline="154" begincolumn="53" endcolumn="69" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="MultiWayShredder" method="shredderWay" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="155" endline="155" begincolumn="53" endcolumn="69" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="MultiWayShredder" method="shredderWay" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="179" endline="179" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="MultiWayShredder" method="shredderWay" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\db\WayShredder.java">
+<violation beginline="88" endline="88" begincolumn="56" endcolumn="72" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="WayShredder" method="shredderWay" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="104" endline="104" begincolumn="56" endcolumn="72" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.db" class="WayShredder" method="shredderWay" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="136" endline="136" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.db" class="WayShredder" method="shredderWay" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\imi\ImiGenerator.java">
+<violation beginline="45" endline="48" begincolumn="17" endcolumn="17" rule="AvoidArrayLoops" ruleset="Optimization Rules" package="mm.gen.imi" class="ImiGenerator" method="updateChecksum" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidArrayLoops" priority="3">
+System.arraycopy is more efficient
+</violation>
+<violation beginline="89" endline="89" begincolumn="61" endcolumn="85" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.imi" class="ImiGenerator" method="genFile" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="97" endline="97" begincolumn="42" endcolumn="82" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.imi" class="ImiGenerator" method="genFile" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="114" endline="114" begincolumn="61" endcolumn="85" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.imi" class="ImiGenerator" method="genFile" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="131" endline="131" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.imi" class="ImiGenerator" method="genFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\osm\MultiWay.java">
+<violation beginline="27" endline="27" begincolumn="25" endcolumn="47" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.gen.osm" class="MultiWay" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="33" endline="35" begincolumn="16" endcolumn="9" rule="UncommentedEmptyConstructor" ruleset="Design Rules" package="mm.gen.osm" class="MultiWay" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UncommentedEmptyConstructor" priority="3">
+Document empty constructor
+</violation>
+<violation beginline="71" endline="71" begincolumn="16" endcolumn="38" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.gen.osm" class="MultiWay" method="getProps" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="128" endline="128" begincolumn="57" endcolumn="72" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.osm" class="MultiWay" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="143" endline="143" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.osm" class="MultiWay" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="154" endline="154" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.osm" class="MultiWay" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="175" endline="175" begincolumn="49" endcolumn="57" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.osm" class="MultiWay" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="182" endline="182" begincolumn="49" endcolumn="57" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.osm" class="MultiWay" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="187" endline="187" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.osm" class="MultiWay" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="277" endline="277" begincolumn="41" endcolumn="49" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.osm" class="MultiWay" method="readExternal" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="283" endline="283" begincolumn="41" endcolumn="49" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.osm" class="MultiWay" method="readExternal" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\osm\Node.java">
+<violation beginline="25" endline="25" begincolumn="25" endcolumn="47" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.gen.osm" class="Node" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="28" endline="29" begincolumn="16" endcolumn="9" rule="UncommentedEmptyConstructor" ruleset="Design Rules" package="mm.gen.osm" class="Node" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UncommentedEmptyConstructor" priority="3">
+Document empty constructor
+</violation>
+<violation beginline="32" endline="32" begincolumn="17" endcolumn="30" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.gen.osm" class="Node" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'fromJSON' called during object construction
+</violation>
+<violation beginline="32" endline="32" begincolumn="17" endcolumn="30" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.gen.osm" class="Node" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'fromJSON' called during object construction
+</violation>
+<violation beginline="99" endline="99" begincolumn="16" endcolumn="38" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.gen.osm" class="Node" method="getProps" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="107" endline="107" begincolumn="36" endcolumn="58" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.gen.osm" class="Node" method="setProps" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="121" endline="121" begincolumn="57" endcolumn="72" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.osm" class="Node" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="128" endline="128" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.osm" class="Node" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="147" endline="147" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.gen.osm" class="Node" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="148" endline="148" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.osm" class="Node" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="167" endline="167" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.osm" class="Node" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\gen\osm\Way.java">
+<violation beginline="26" endline="26" begincolumn="25" endcolumn="47" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.gen.osm" class="Way" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="30" endline="32" begincolumn="16" endcolumn="9" rule="UncommentedEmptyConstructor" ruleset="Design Rules" package="mm.gen.osm" class="Way" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UncommentedEmptyConstructor" priority="3">
+Document empty constructor
+</violation>
+<violation beginline="72" endline="72" begincolumn="16" endcolumn="38" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.gen.osm" class="Way" method="getProps" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="80" endline="80" begincolumn="36" endcolumn="58" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.gen.osm" class="Way" method="setProps" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="94" endline="94" begincolumn="57" endcolumn="72" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.osm" class="Way" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="105" endline="105" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.osm" class="Way" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="116" endline="116" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.osm" class="Way" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="136" endline="136" begincolumn="51" endcolumn="60" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.osm" class="Way" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="141" endline="141" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.gen.osm" class="Way" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="236" endline="236" begincolumn="43" endcolumn="52" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.gen.osm" class="Way" method="readExternal" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\lay\Cell.java">
+<violation beginline="64" endline="64" begincolumn="51" endcolumn="62" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay" class="Cell" method="getCellStream" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="93" endline="108" begincolumn="41" endcolumn="41" rule="SwitchStmtsShouldHaveDefault" ruleset="Design Rules" package="mm.lay" class="Cell" method="getCellStream" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#SwitchStmtsShouldHaveDefault" priority="3">
+Switch statements should have a default label
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\lay\Layer.java">
+<violation beginline="153" endline="153" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay" class="Layer" method="writeHeader" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="161" endline="161" begincolumn="34" endcolumn="78" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay" class="Layer" method="getCellArray" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="198" endline="198" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay" class="Layer" method="finishCurrentCell" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="226" endline="226" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay" class="Layer" method="finish" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\lay\Point.java">
+<violation beginline="61" endline="62" begincolumn="41" endcolumn="81" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay" class="Point" method="interMediatePoint" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\lay\RelCoordConverter.java">
+<violation beginline="71" endline="71" begincolumn="40" endcolumn="104" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay" class="RelCoordConverter" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="74" endline="75" begincolumn="48" endcolumn="75" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay" class="RelCoordConverter" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="82" endline="82" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.lay" class="RelCoordConverter" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="122" endline="122" begincolumn="40" endcolumn="104" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay" class="RelCoordConverter" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="125" endline="126" begincolumn="48" endcolumn="75" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay" class="RelCoordConverter" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="133" endline="133" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.lay" class="RelCoordConverter" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="175" endline="175" begincolumn="39" endcolumn="115" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay" class="RelCoordConverter" method="getCellBounds" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\lay\types\BaseGraphic.java">
+<violation beginline="66" endline="66" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="BaseGraphic" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="100" endline="100" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.lay.types" class="BaseGraphic" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="101" endline="101" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="BaseGraphic" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="118" endline="118" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.lay.types" class="BaseGraphic" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="119" endline="119" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="BaseGraphic" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\lay\types\Carrier.java">
+<violation beginline="40" endline="41" begincolumn="16" endcolumn="9" rule="UncommentedEmptyConstructor" ruleset="Design Rules" package="mm.lay.types" class="Carrier" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UncommentedEmptyConstructor" priority="3">
+Document empty constructor
+</violation>
+<violation beginline="44" endline="44" begincolumn="17" endcolumn="30" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.lay.types" class="Carrier" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'fromJSON' called during object construction
+</violation>
+<violation beginline="44" endline="44" begincolumn="17" endcolumn="30" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.lay.types" class="Carrier" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'fromJSON' called during object construction
+</violation>
+<violation beginline="70" endline="70" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.lay.types" class="Carrier" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="71" endline="71" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="Carrier" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="96" endline="96" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.lay.types" class="Carrier" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="97" endline="97" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="Carrier" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\lay\types\PolyArea.java">
+<violation beginline="47" endline="48" begincolumn="16" endcolumn="9" rule="UncommentedEmptyConstructor" ruleset="Design Rules" package="mm.lay.types" class="PolyArea" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UncommentedEmptyConstructor" priority="3">
+Document empty constructor
+</violation>
+<violation beginline="51" endline="51" begincolumn="17" endcolumn="30" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.lay.types" class="PolyArea" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'fromJSON' called during object construction
+</violation>
+<violation beginline="56" endline="56" begincolumn="17" endcolumn="30" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.lay.types" class="PolyArea" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'fromJSON' called during object construction
+</violation>
+<violation beginline="94" endline="94" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="PolyArea" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="110" endline="110" begincolumn="65" endcolumn="81" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay.types" class="PolyArea" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="116" endline="116" begincolumn="65" endcolumn="81" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay.types" class="PolyArea" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="121" endline="121" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.lay.types" class="PolyArea" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="122" endline="122" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="PolyArea" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="156" endline="156" begincolumn="57" endcolumn="73" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay.types" class="PolyArea" method="readExternal" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="162" endline="162" begincolumn="57" endcolumn="73" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay.types" class="PolyArea" method="readExternal" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="272" endline="272" begincolumn="33" endcolumn="50" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.lay.types" class="PolyArea" method="getAsStream" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="289" endline="289" begincolumn="33" endcolumn="50" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.lay.types" class="PolyArea" method="getAsStream" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="312" endline="312" begincolumn="33" endcolumn="51" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="PolyArea" method="getAsStream" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="314" endline="314" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.lay.types" class="PolyArea" method="getAsStream" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="333" endline="333" begincolumn="33" endcolumn="50" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.lay.types" class="PolyArea" method="getAsStream" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="345" endline="345" begincolumn="33" endcolumn="52" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="PolyArea" method="getAsStream" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\lay\types\PolyLine.java">
+<violation beginline="52" endline="52" begincolumn="17" endcolumn="30" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.lay.types" class="PolyLine" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'fromJSON' called during object construction
+</violation>
+<violation beginline="57" endline="57" begincolumn="17" endcolumn="30" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.lay.types" class="PolyLine" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'fromJSON' called during object construction
+</violation>
+<violation beginline="91" endline="91" begincolumn="54" endcolumn="69" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay.types" class="PolyLine" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="98" endline="98" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="PolyLine" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="122" endline="122" begincolumn="44" endcolumn="58" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay.types" class="PolyLine" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="125" endline="125" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.lay.types" class="PolyLine" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="126" endline="126" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="PolyLine" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="170" endline="170" begincolumn="36" endcolumn="50" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay.types" class="PolyLine" method="readExternal" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="301" endline="301" begincolumn="33" endcolumn="52" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="PolyLine" method="getAsStream" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\lay\types\SubPolyArea.java">
+<violation beginline="52" endline="52" begincolumn="17" endcolumn="30" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.lay.types" class="SubPolyArea" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'fromJSON' called during object construction
+</violation>
+<violation beginline="57" endline="57" begincolumn="17" endcolumn="30" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.lay.types" class="SubPolyArea" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'fromJSON' called during object construction
+</violation>
+<violation beginline="91" endline="91" begincolumn="54" endcolumn="69" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay.types" class="SubPolyArea" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="98" endline="98" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="SubPolyArea" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="122" endline="122" begincolumn="44" endcolumn="58" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay.types" class="SubPolyArea" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="125" endline="125" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.lay.types" class="SubPolyArea" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="126" endline="126" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.lay.types" class="SubPolyArea" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="170" endline="170" begincolumn="36" endcolumn="50" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.lay.types" class="SubPolyArea" method="readExternal" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.gen\src\main\java\mm\text\TextDbGenerator.java">
+<violation beginline="148" endline="148" begincolumn="40" endcolumn="67" rule="UseLocaleWithCaseConversions" ruleset="Design Rules" package="mm.text" class="TextDbGenerator" method="checkLookUp" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UseLocaleWithCaseConversions" priority="3">
+When doing a String.toLowerCase()/toUpperCase() call, use a Locale
+</violation>
+<violation beginline="205" endline="205" begincolumn="25" endcolumn="43" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.text" class="TextDbGenerator" method="inneraddText" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.io\src\main\java\mm\io\RandomAccessFile.java">
+<violation beginline="41" endline="41" begincolumn="23" endcolumn="47" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.io" class="RandomAccessFile" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'LinkedHashMap'; use the interface instead
+</violation>
+<violation beginline="55" endline="56" begincolumn="35" endcolumn="33" rule="EmptyCatchBlock" ruleset="Basic Rules" package="mm.io" class="RandomAccessFile" method="removeEldestEntry" externalInfoUrl="http://pmd.sourceforge.net/rules/basic.html#EmptyCatchBlock" priority="3">
+Avoid empty catch blocks
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.io\src\main\java\mm\io\ReferenceResolver.java">
+<violation beginline="250" endline="250" begincolumn="93" endcolumn="113" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.io" class="ReferenceResolver" method="setManiesToOne" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="348" endline="348" begincolumn="59" endcolumn="114" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.io" class="ReferenceResolver" method="createReferenceFile" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.io\src\main\java\mm\io\StreamableIterator.java">
+<violation beginline="87" endline="87" begincolumn="24" endcolumn="33" rule="ConstructorCallsOverridableMethod" ruleset="Design Rules" package="mm.io" class="StreamableIterator" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ConstructorCallsOverridableMethod" priority="1">
+Overridable method 'findNext' called during object construction
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.io\src\main\java\mm\io\StreamableSorter.java">
+<violation beginline="47" endline="47" begincolumn="19" endcolumn="34" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.io" class="StreamableSorter" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'LinkedList'; use the interface instead
+</violation>
+<violation beginline="123" endline="123" begincolumn="25" endcolumn="73" rule="LocalVariableCouldBeFinal" ruleset="Optimization Rules" package="mm.io" class="StreamableSorter" method="presortFile" variable="isInReservoir" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#LocalVariableCouldBeFinal" priority="3">
+Local variable 'isInReservoir' could be declared final
+</violation>
+<violation beginline="128" endline="128" begincolumn="53" endcolumn="87" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.io" class="StreamableSorter" method="presortFile" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="132" endline="132" begincolumn="21" endcolumn="34" rule="UseCollectionIsEmpty" ruleset="Design Rules" package="mm.io" class="StreamableSorter" method="presortFile" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UseCollectionIsEmpty" priority="3">
+Substitute calls to size() == 0 (or size() != 0) with calls to isEmpty()
+</violation>
+<violation beginline="190" endline="190" begincolumn="46" endcolumn="103" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.io" class="StreamableSorter" method="mergeManyFiles" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="214" endline="214" begincolumn="50" endcolumn="66" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.io" class="StreamableSorter" method="process" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.io\src\main\java\mm\io\base\DecoupledInputStream.java">
+<violation beginline="122" endline="124" begincolumn="29" endcolumn="9" rule="AvoidSynchronizedAtMethodLevel" ruleset="Design Rules" package="mm.io.base" class="DecoupledInputStream" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#AvoidSynchronizedAtMethodLevel" priority="3">
+Use block level rather than method level synchronization
+</violation>
+<violation beginline="132" endline="134" begincolumn="29" endcolumn="9" rule="AvoidSynchronizedAtMethodLevel" ruleset="Design Rules" package="mm.io.base" class="DecoupledInputStream" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#AvoidSynchronizedAtMethodLevel" priority="3">
+Use block level rather than method level synchronization
+</violation>
+<violation beginline="175" endline="176" begincolumn="27" endcolumn="25" rule="EmptyCatchBlock" ruleset="Basic Rules" package="mm.io.base" class="DecoupledInputStream$SourceReader" method="run" externalInfoUrl="http://pmd.sourceforge.net/rules/basic.html#EmptyCatchBlock" priority="3">
+Avoid empty catch blocks
+</violation>
+<violation beginline="179" endline="180" begincolumn="35" endcolumn="33" rule="EmptyCatchBlock" ruleset="Basic Rules" package="mm.io.base" class="DecoupledInputStream$SourceReader" method="run" externalInfoUrl="http://pmd.sourceforge.net/rules/basic.html#EmptyCatchBlock" priority="3">
+Avoid empty catch blocks
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.io\src\main\java\mm\io\base\DecoupledOutputStream.java">
+<violation beginline="123" endline="124" begincolumn="27" endcolumn="25" rule="EmptyCatchBlock" ruleset="Basic Rules" package="mm.io.base" class="DecoupledOutputStream" method="close" externalInfoUrl="http://pmd.sourceforge.net/rules/basic.html#EmptyCatchBlock" priority="3">
+Avoid empty catch blocks
+</violation>
+<violation beginline="166" endline="167" begincolumn="27" endcolumn="25" rule="EmptyCatchBlock" ruleset="Basic Rules" package="mm.io.base" class="DecoupledOutputStream$SourceReader" method="run" externalInfoUrl="http://pmd.sourceforge.net/rules/basic.html#EmptyCatchBlock" priority="3">
+Avoid empty catch blocks
+</violation>
+<violation beginline="171" endline="172" begincolumn="35" endcolumn="33" rule="EmptyCatchBlock" ruleset="Basic Rules" package="mm.io.base" class="DecoupledOutputStream$SourceReader" method="run" externalInfoUrl="http://pmd.sourceforge.net/rules/basic.html#EmptyCatchBlock" priority="3">
+Avoid empty catch blocks
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.io\src\main\java\mm\io\base\MemoryReservoir.java">
+<violation beginline="29" endline="29" begincolumn="44" endcolumn="48" rule="ImmutableField" ruleset="Design Rules" package="mm.io.base" class="MemoryReservoir" variable="queue" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ImmutableField" priority="3">
+Private field 'queue' could be made final; it is only initialized in the declaration or constructor.
+</violation>
+<violation beginline="30" endline="30" begincolumn="49" endcolumn="58" rule="ImmutableField" ruleset="Design Rules" package="mm.io.base" class="MemoryReservoir" variable="references" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ImmutableField" priority="3">
+Private field 'references' could be made final; it is only initialized in the declaration or constructor.
+</violation>
+<violation beginline="32" endline="32" begincolumn="32" endcolumn="39" rule="MethodArgumentCouldBeFinal" ruleset="Optimization Rules" package="mm.io.base" class="MemoryReservoir" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#MethodArgumentCouldBeFinal" priority="3">
+Parameter 'size' is not assigned and could be declared final
+</violation>
+<violation beginline="33" endline="33" begincolumn="17" endcolumn="43" rule="LocalVariableCouldBeFinal" ruleset="Optimization Rules" package="mm.io.base" class="MemoryReservoir" variable="reservoirSize" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#LocalVariableCouldBeFinal" priority="3">
+Local variable 'reservoirSize' could be declared final
+</violation>
+<violation beginline="36" endline="36" begincolumn="40" endcolumn="122" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.io.base" class="MemoryReservoir" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="42" endline="42" begincolumn="17" endcolumn="54" rule="LocalVariableCouldBeFinal" ruleset="Optimization Rules" package="mm.io.base" class="MemoryReservoir" method="isInReservoir" variable="enqeued" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#LocalVariableCouldBeFinal" priority="3">
+Local variable 'enqeued' could be declared final
+</violation>
+<violation beginline="55" endline="55" begincolumn="35" endcolumn="42" rule="MethodArgumentCouldBeFinal" ruleset="Optimization Rules" package="mm.io.base" class="MemoryReservoir$Reservoire" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#MethodArgumentCouldBeFinal" priority="3">
+Parameter 'size' is not assigned and could be declared final
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.o5m.reader\src\main\java\mm\o5m\reader\O5mDataObject.java">
+<violation beginline="38" endline="38" begincolumn="19" endcolumn="41" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.o5m.reader" class="O5mDataObject" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="64" endline="64" begincolumn="33" endcolumn="50" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mDataObject" method="readProps" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="113" endline="113" begincolumn="16" endcolumn="38" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.o5m.reader" class="O5mDataObject" method="getProps" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.o5m.reader\src\main\java\mm\o5m\reader\O5mReader.java">
+<violation beginline="53" endline="55" begincolumn="16" endcolumn="9" rule="UncommentedEmptyConstructor" ruleset="Design Rules" package="mm.o5m.reader" class="O5mReader" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UncommentedEmptyConstructor" priority="3">
+Document empty constructor
+</violation>
+<violation beginline="66" endline="66" begincolumn="17" endcolumn="34" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="76" endline="76" begincolumn="54" endcolumn="87" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="88" endline="88" begincolumn="41" endcolumn="56" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="91" endline="91" begincolumn="41" endcolumn="58" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="94" endline="94" begincolumn="41" endcolumn="58" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="101" endline="101" begincolumn="41" endcolumn="58" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="102" endline="102" begincolumn="41" endcolumn="58" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="106" endline="106" begincolumn="41" endcolumn="56" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="109" endline="109" begincolumn="41" endcolumn="58" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="116" endline="116" begincolumn="41" endcolumn="58" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="117" endline="117" begincolumn="41" endcolumn="58" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="121" endline="121" begincolumn="41" endcolumn="56" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="124" endline="124" begincolumn="41" endcolumn="58" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="136" endline="136" begincolumn="33" endcolumn="50" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="139" endline="139" begincolumn="33" endcolumn="50" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="153" endline="153" begincolumn="17" endcolumn="34" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="154" endline="154" begincolumn="17" endcolumn="34" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="155" endline="155" begincolumn="17" endcolumn="34" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="156" endline="156" begincolumn="17" endcolumn="34" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.o5m.reader" class="O5mReader" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="160" endline="160" begincolumn="17" endcolumn="108" rule="MethodReturnsInternalArray" ruleset="Security Code Guidelines" package="mm.o5m.reader" class="O5mReader" method="getRelStringPair" externalInfoUrl="http://pmd.sourceforge.net/rules/sunsecure.html#MethodReturnsInternalArray" priority="3">
+Returning 'stringPairs' may expose an internal array.
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.o5m.reader\src\main\java\mm\o5m\reader\O5mRelation.java">
+<violation beginline="52" endline="52" begincolumn="42" endcolumn="70" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.o5m.reader" class="O5mRelation" method="readFromBuffer" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.tile.gen\src\main\java\mm\tile\gen\Generator.java">
+<violation beginline="57" endline="57" begincolumn="26" endcolumn="38" rule="MethodArgumentCouldBeFinal" ruleset="Optimization Rules" package="mm.tile.gen" class="Generator" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#MethodArgumentCouldBeFinal" priority="3">
+Parameter 'dataPath' is not assigned and could be declared final
+</violation>
+<violation beginline="88" endline="88" begincolumn="41" endcolumn="59" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.tile.gen" class="Generator" method="newNode" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="105" endline="105" begincolumn="41" endcolumn="59" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.tile.gen" class="Generator" method="newWay" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="147" endline="147" begincolumn="41" endcolumn="59" rule="AvoidPrintStackTrace" ruleset="Java Logging Rules" package="mm.tile.gen" class="Generator" method="newRelation" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#AvoidPrintStackTrace" priority="3">
+Avoid printStackTrace(); use a logger call instead.
+</violation>
+<violation beginline="166" endline="166" begincolumn="17" endcolumn="34" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.tile.gen" class="Generator" method="readFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.tile.gen\src\main\java\mm\tile\gen\osm\Bounds.java">
+<violation beginline="32" endline="34" begincolumn="16" endcolumn="9" rule="UncommentedEmptyConstructor" ruleset="Design Rules" package="mm.tile.gen.osm" class="Bounds" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UncommentedEmptyConstructor" priority="3">
+Document empty constructor
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.tile.gen\src\main\java\mm\tile\gen\osm\Member.java">
+<violation beginline="103" endline="103" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.tile.gen.osm" class="Member" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.tile.gen\src\main\java\mm\tile\gen\osm\Node.java">
+<violation beginline="45" endline="45" begincolumn="25" endcolumn="47" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.tile.gen.osm" class="Node" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="48" endline="49" begincolumn="16" endcolumn="9" rule="UncommentedEmptyConstructor" ruleset="Design Rules" package="mm.tile.gen.osm" class="Node" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UncommentedEmptyConstructor" priority="3">
+Document empty constructor
+</violation>
+<violation beginline="115" endline="115" begincolumn="16" endcolumn="38" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.tile.gen.osm" class="Node" method="getProps" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="123" endline="123" begincolumn="36" endcolumn="58" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.tile.gen.osm" class="Node" method="setProps" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="199" endline="199" begincolumn="49" endcolumn="64" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Node" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.tile.gen\src\main\java\mm\tile\gen\osm\Relation.java">
+<violation beginline="51" endline="51" begincolumn="25" endcolumn="47" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.tile.gen.osm" class="Relation" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="55" endline="57" begincolumn="16" endcolumn="9" rule="UncommentedEmptyConstructor" ruleset="Design Rules" package="mm.tile.gen.osm" class="Relation" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UncommentedEmptyConstructor" priority="3">
+Document empty constructor
+</violation>
+<violation beginline="105" endline="105" begincolumn="16" endcolumn="38" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.tile.gen.osm" class="Relation" method="getProps" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="113" endline="113" begincolumn="36" endcolumn="58" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.tile.gen.osm" class="Relation" method="setProps" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="138" endline="138" begincolumn="42" endcolumn="111" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Relation" method="getBounds" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="148" endline="148" begincolumn="50" endcolumn="61" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Relation" method="getBounds" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="159" endline="159" begincolumn="50" endcolumn="75" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Relation" method="getBounds" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="215" endline="215" begincolumn="51" endcolumn="74" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Relation" method="readExternal" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="221" endline="221" begincolumn="49" endcolumn="71" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Relation" method="readExternal" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="227" endline="227" begincolumn="59" endcolumn="86" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Relation" method="readExternal" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="248" endline="248" begincolumn="49" endcolumn="64" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Relation" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="301" endline="301" begincolumn="51" endcolumn="74" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Relation" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="307" endline="307" begincolumn="49" endcolumn="71" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Relation" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="313" endline="313" begincolumn="59" endcolumn="86" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Relation" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.tile.gen\src\main\java\mm\tile\gen\osm\Way.java">
+<violation beginline="49" endline="49" begincolumn="25" endcolumn="47" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.tile.gen.osm" class="Way" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="52" endline="54" begincolumn="16" endcolumn="9" rule="UncommentedEmptyConstructor" ruleset="Design Rules" package="mm.tile.gen.osm" class="Way" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#UncommentedEmptyConstructor" priority="3">
+Document empty constructor
+</violation>
+<violation beginline="94" endline="94" begincolumn="16" endcolumn="38" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.tile.gen.osm" class="Way" method="getProps" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="102" endline="102" begincolumn="36" endcolumn="58" rule="LooseCoupling" ruleset="Type Resolution Rules" package="mm.tile.gen.osm" class="Way" method="setProps" externalInfoUrl="http://pmd.sourceforge.net/rules/typeresolution.html#LooseCoupling" priority="3">
+Avoid using implementation types like 'HashMap'; use the interface instead
+</violation>
+<violation beginline="131" endline="131" begincolumn="42" endcolumn="111" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Way" method="getBounds" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="176" endline="176" begincolumn="43" endcolumn="52" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Way" method="readExternal" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="195" endline="195" begincolumn="49" endcolumn="64" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Way" method="toJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="238" endline="238" begincolumn="43" endcolumn="52" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.osm" class="Way" method="fromJSON" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.tile.gen\src\main\java\mm\tile\gen\resolve\RelationRelationResolver.java">
+<violation beginline="119" endline="119" begincolumn="47" endcolumn="54" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.resolve" class="RelationRelationResolver" method="generateIdFile" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+<violation beginline="145" endline="145" begincolumn="33" endcolumn="50" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.tile.gen.resolve" class="RelationRelationResolver" method="dumpRelationFile" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="146" endline="147" begincolumn="27" endcolumn="25" rule="EmptyCatchBlock" ruleset="Basic Rules" package="mm.tile.gen.resolve" class="RelationRelationResolver" method="dumpRelationFile" externalInfoUrl="http://pmd.sourceforge.net/rules/basic.html#EmptyCatchBlock" priority="3">
+Avoid empty catch blocks
+</violation>
+<violation beginline="159" endline="159" begincolumn="25" endcolumn="42" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.tile.gen.resolve" class="RelationRelationResolver" method="mergeRelations" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.tile.gen\src\main\java\mm\tile\gen\resolve\RelationWayResolver.java">
+<violation beginline="48" endline="168" begincolumn="8" endcolumn="1" rule="ClassWithOnlyPrivateConstructorsShouldBeFinal" ruleset="Design Rules" package="mm.tile.gen.resolve" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ClassWithOnlyPrivateConstructorsShouldBeFinal" priority="1">
+A class which only has private constructors should be final
+</violation>
+<violation beginline="91" endline="91" begincolumn="41" endcolumn="58" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.tile.gen.resolve" class="RelationWayResolver" method="setResolvedRefs" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+<violation beginline="114" endline="114" begincolumn="47" endcolumn="54" rule="AvoidInstantiatingObjectsInLoops" ruleset="Optimization Rules" package="mm.tile.gen.resolve" class="RelationWayResolver" method="generateIdFile" externalInfoUrl="http://pmd.sourceforge.net/rules/optimizations.html#AvoidInstantiatingObjectsInLoops" priority="3">
+Avoid instantiating new objects inside loops
+</violation>
+</file>
+<file name="D:\Misc\MyProgs\Magellan\ThirdSoft\mm.gen-master\mm\mm.tile.gen\src\main\java\mm\tile\gen\resolve\WayNodeResolver.java">
+<violation beginline="38" endline="106" begincolumn="8" endcolumn="1" rule="ClassWithOnlyPrivateConstructorsShouldBeFinal" ruleset="Design Rules" package="mm.tile.gen.resolve" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#ClassWithOnlyPrivateConstructorsShouldBeFinal" priority="1">
+A class which only has private constructors should be final
+</violation>
+<violation beginline="40" endline="40" begincolumn="38" endcolumn="43" rule="FinalFieldCouldBeStatic" ruleset="Design Rules" package="mm.tile.gen.resolve" class="WayNodeResolver" externalInfoUrl="http://pmd.sourceforge.net/rules/design.html#FinalFieldCouldBeStatic" priority="3">
+This final field could be made static
+</violation>
+<violation beginline="81" endline="81" begincolumn="41" endcolumn="58" rule="SystemPrintln" ruleset="Java Logging Rules" package="mm.tile.gen.resolve" class="WayNodeResolver" method="setResolvedRefs" externalInfoUrl="http://pmd.sourceforge.net/rules/logging-java.html#SystemPrintln" priority="2">
+System.out.print is used
+</violation>
+</file>
+</pmd>
